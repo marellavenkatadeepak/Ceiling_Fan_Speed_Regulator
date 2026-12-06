@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>fa</type>
+  <automaton>
+    <state id="0" name="OFF"><x>100.0</x><y>180.0</y><initial/><final/></state>
+    <state id="1" name="SPEED1"><x>300.0</x><y>180.0</y><final/></state>
+    <state id="2" name="SPEED2"><x>500.0</x><y>180.0</y><final/></state>
+    <state id="3" name="SPEED3"><x>700.0</x><y>180.0</y><final/></state>
+    <transition><from>0</from><to>1</to><read>T</read></transition>
+    <transition><from>1</from><to>2</to><read>T</read></transition>
+    <transition><from>2</from><to>3</to><read>T</read></transition>
+    <transition><from>3</from><to>0</to><read>T</read></transition>
+  </automaton>
+</structure>
